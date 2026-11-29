@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Safar Saathi - Taxi, E-Rickshaw, Car, Bike, CNG, Loader - Free Download</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#FFFFFF;color:#111;width:100%;overflow-x:hidden;padding-bottom:75px}
+
+/* WELCOME DHAMAKA */
+#welcome{position:fixed;inset:0;background:rgba(10,26,47,.92);z-index:9999;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+.wbox{background:#fff;border-radius:25px;padding:30px 18px;max-width:420px;width:95%;box-shadow:0 0 40px #FFC107;animation:pop .5s ease}
+@keyframes pop{from{transform:scale(.7)}to{transform:scale(1)}}
+.wbox .gift{font-size:80px;animation:bounce 1s infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.wbox h2{font-size:28px;color:#0A1A2F;line-height:1.2}
+.wbox h2 span{color:#FFC107}
+.wbox p{margin:12px 0;font-size:17px}
+.wbox button{background:#FFC107;border:0;padding:16px 20px;border-radius:50px;font-size:20px;font-weight:900;width:100%;cursor:pointer}
+
+/* TOP */
+.top{width:100%;background:#FFFFFF;text-align:center;padding:15px 10px 10px;position:relative;overflow:hidden}
+.road{font-size:30px;white-space:nowrap;animation:run 6s linear infinite;margin:5px 0}
+@keyframes run{from{transform:translateX(100%)}to{transform:translateX(-100%)}}
+.top h1{font-size:56px;line-height:1}
+.top h1 .safar{color:#0A1A2F}
+.top h1 .saathi{color:#FFC107}
+.top h1 span{color:#0A1A2F;font-size:20px;display:block;margin-top:8px;letter-spacing:2px;font-weight:800}
+.badge{display:inline-block;background:#00C853;color:#fff;padding:8px 16px;border-radius:50px;font-size:14px;font-weight:800;margin-top:12px}
+.top p{font-size:20px;margin-top:12px;color:#111}
+.top p b{color:#00C853}
+.main-btn{display:block;width:95%;max-width:500px;margin:20px auto;background:#FFC107;color:#000;text-align:center;padding:22px 10px;border-radius:60px;font-size:26px;font-weight:900;text-decoration:none;box-shadow:0 10px 25px rgba(255,193,7,.5)}
+.main-btn small{display:block;font-size:15px;font-weight:600}
+
+/* ==== ADS KI JAGAH KA STYLE - YAHAN KUCH MAT CHHEDNA ==== */
+.ad-box{background:#F1F1F1;border:2px dashed #ccc;border-radius:12px;text-align:center;padding:15px 5px;margin:15px auto;max-width:500px;font-size:13px;color:#888}
+.ad-box b{color:#555;font-size:14px}
+.sticky-ad{position:fixed;bottom:0;left:0;width:100%;background:#fff;border-top:2px solid #FFC107;text-align:center;padding:8px 5px;z-index:999;box-shadow:0 -5px 15px rgba(0,0,0,.15)}
+.sticky-ad .ad-box{margin:0 auto;padding:8px 5px;border:0;background:#F8F9FA}
+
+/* COMPARE */
+.compare{background:#F8F9FA;padding:22px 12px;text-align:center}
+.compare h2{color:#0A1A2F;font-size:25px}
+.compare h2 span{color:#00C853}
+.ctable{max-width:500px;margin:15px auto;background:#fff;border-radius:18px;overflow:hidden;border:2px solid #eee}
+.crow{display:flex;justify-content:space-between;padding:14px 15px;border-bottom:1px solid #eee;font-size:16px}
+.crow:last-child{background:#FFF8E1}
+.crow:last-child b{color:#00C853;font-size:18px}
+
+.gaadi{background:#FFFFFF;color:#111;width:100%;padding:20px 10px;text-align:center;border-top:3px solid #FFC107}
+.gaadi h2{color:#0A1A2F;font-size:26px}
+.box{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:15px}
+.item{background:#F1F1F1;border-radius:18px;width:30%;padding:15px 5px;text-align:center}
+.item span{font-size:38px}
+.item b{font-size:15px;display:block;margin-top:5px}
+
+.driver{background:#00C853;width:100%;padding:25px 12px;text-align:center}
+.driver h2{font-size:28px;color:white}
+.driver ul{background:white;color:#111;list-style:none;padding:18px;border-radius:18px;margin:15px 0;text-align:left;font-size:18px}
+.driver ul li{padding:10px 0;border-bottom:1px solid #eee}
+.customer{background:#FFC107;color:#000;width:100%;padding:25px 12px;text-align:center}
+.customer h2{font-size:28px}
+.customer ul{background:white;color:#111;list-style:none;padding:18px;border-radius:18px;margin:15px 0;text-align:left;font-size:18px}
+.customer ul li{padding:10px 0;border-bottom:1px solid #eee}
+.btn2{display:block;width:95%;max-width:500px;margin:15px auto;background:#0A1A2F;color:white;text-align:center;padding:20px 10px;border-radius:60px;font-size:24px;font-weight:900;text-decoration:none}
+.footer{background:#0A1A2F;padding:20px;text-align:center;font-size:15px;color:#fff}
+</style>
+</head>
+<body>
+
+<!-- WELCOME GIFT -->
+<div id="welcome">
+<div class="wbox">
+<div class="gift">🎁</div>
+<h2>DHAMAKA! 🎉<br><span>SAFAR SAATHI</span> AA GAYA</h2>
+<p>🎊 Kopaganj se shuru, ab pure India ke liye<br><b>100% Free Download - Koi Charge Nahi</b></p>
+<button onclick="document.getElementById('welcome').style.display='none'">🎁 GIFT KHOLO - APP DEKHO</button>
+<p style="font-size:13px;color:#777;margin-top:10px">Ola - Uber ko Bhool Jao, Ab Apna App Hai!</p>
+</div>
+</div>
+
+<div class="top">
+<div class="road">🛺 💨 🚕 💨 🚗 💨 🏍️ 💨 🚙 💨</div>
+<h1><span class="safar">SAFAR</span> <span class="saathi">SAATHI</span><span>APNA APP • APNA RATE • APNI KAMAI</span></h1>
+<div class="badge">✦ KOPAGANJ KA APNA APP - PURE INDIA KE LIYE ✦</div>
+<p>अब सफ़र होगा <b>अपनी मर्ज़ी से!</b></p>
+<p>Taxi, E-Rickshaw, Car, Bike, CNG - सब एक जगह</p>
+<a class="main-btn" href="https://github.com/kalasach123-pixel/SAFAR-SAATHI/raw/main/Safar%20Saathi.apk">⬇ अभी Download करो<small>100% Free - GitHub Se Direct Download Hoga</small></a>
+
+<!-- ===== AD 1 - YAHIN HAI - TOP WALA AD - Download Button ke NEECHE ===== -->
+<div class="ad-box">
+<b>ADVERTISEMENT</b><br>
+<span>🔥 Yahan Ad Aayega - 320x100 Banner</span>
+<!-- BAAD ME YAHAN AdMob KA CODE DALNA -->
+</div>
+
+<p style="font-size:15px;color:#555">Download par Click karte hi App Download hona shuru ho jayega</p>
+</div>
+
+<div class="compare">
+<h2>🤔 Kyun <span>Safar Saathi</span> Hi Best Hai?</h2>
+<div class="ctable">
+<div class="crow"><span>🚕 Ola / Uber Commission</span><b>25% - 30% Kat-ta Hai</b></div>
+<div class="crow"><span>💰 Safar Saathi Commission</span><b>0% - Pura Paisa Driver Ka</b></div>
+<div class="crow"><span>📍 Rate Kaun Tay Karega?</span><b>Driver Khud - Apni Marzi Se</b></div>
+<div class="crow"><span>⭐ Apne Area Ka Driver</span><b>✅ Haan, Apna Pehchana Wala</b></div>
+</div>
+<p style="font-size:15px;margin-top:5px">Ola-Uber me Company Kamaati Hai, Yahan <b>Driver Kamaata Hai!</b></p>
+</div>
+
+<div class="gaadi">
+<h2>🚖 सब गाड़ी एक ही App में</h2>
+<div class="box">
+<div class="item"><span>🚕</span><b>Taxi</b></div>
+<div class="item"><span>🛺</span><b>E-Rickshaw</b></div>
+<div class="item"><span>🚗</span><b>Car</b></div>
+<div class="item"><span>🏍️</span><b>Bike</b></div>
+<div class="item"><span>🚙</span><b>CNG Car</b></div>
+<div class="item"><span>🛻</span><b>Loader</b></div>
+<div class="item"><span>🚐</span><b>Auto</b></div>
+<div class="item"><span>🚚</span><b>Chhota Hathi</b></div>
+<div class="item"><span>📍</span><b>Sab Gaadi</b></div>
+</div>
+</div>
+
+<!-- ===== AD 2 - YAHIN HAI - MIDDLE WALA BADA AD - Gaadi ke BAAD, Driver se PEHLE ===== -->
+<div class="ad-box" style="padding:25px 5px;">
+<b>ADVERTISEMENT</b><br>
+<span>🔥 Yahan Bada Ad Aayega - 300x250</span>
+<!-- BAAD ME YAHAN AdMob KA CODE DALNA -->
+</div>
+
+<div class="driver">
+<h2>🚕 Driver बनो - Free Register करो</h2>
+<ul>
+<li>✅ <b>Register बिल्कुल Free है</b></li>
+<li>✅ <b>1 KM का Rate आप खुद तय करो</b> - 10 Rs लेना है या 15 Rs, आपकी मर्ज़ी</li>
+<li>✅ <b>पूरी कमाई आपकी</b> - कोई Commission नहीं कटेगा</li>
+<li>✅ <b>जो गाड़ी चलाते हो वही चलाओ</b> - Taxi, E-Rickshaw, Car, Bike, CNG, Loader सब चलेगा</li>
+</ul>
+<a class="main-btn" href="https://github.com/kalasach123-pixel/SAFAR-SAATHI/raw/main/Safar%20Saathi.apk">🚕 Driver Register करो<small>App Download करके Register करो - Free</small></a>
+</div>
+
+<div class="customer">
+<h2>😊 Customer बनो - Ride Book करो</h2>
+<ul>
+<li>✅ <b>एक ही App में सब गाड़ी मिलेगी</b></li>
+<li>✅ <b>Rate पहले से पता चलेगा</b> - बाद में कोई लड़ाई नहीं</li>
+<li>✅ <b>अपने Area का Driver चुनो</b></li>
+<li>✅ <b>Download बिल्कुल Free है</b></li>
+</ul>
+<a class="btn2" href="https://github.com/kalasach123-pixel/SAFAR-SAATHI/raw/main/Safar%20Saathi.apk">⬇ App Download करो - Ride Book करो</a>
+</div>
+
+<div class="footer">
+<b style="color:#FFC107;font-size:20px">Safar Saathi - अपना App, अपना Rate, अपनी कमाई</b><br>
+Kopaganj से शुरू, पूरे India के लिए<br><br>© 2026 Safar Saathi
+</div>
+
+<!-- ===== AD 3 - YAHIN HAI - BOTTOM WALA CHIPKA HUA AD - Footer ke BAAD, </body> se PEHLE ===== -->
+<div class="sticky-ad">
+<div class="ad-box">
+<b>ADVERTISEMENT - </b><span>Yahan Hamesha Ad Dikhega</span>
+<!-- BAAD ME YAHAN AdMob KA CODE DALNA -->
+</div>
+</div>
+
+</body>
+  </html>
